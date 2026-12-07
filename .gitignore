@@ -11,3 +11,6 @@ assets/libs/
 node_modules/
 vendor
 .idea
+# local-only: Claude worktrees and the uncompressed source video
+.claude/
+octopus_arm_muscles_v9_HQ.mp4

@@ -1,7 +1,17 @@
 <div class="col">
   <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
     <div class="card h-100 hoverable">
-      {% if project.img %}
+      {% if project.video %}
+        <video
+          class="card-img-top"
+          src="{{ project.video | relative_url }}"
+          {% if project.img %}poster="{{ project.img | relative_url }}"{% endif %}
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+      {% elsif project.img %}
         {%
           include figure.liquid
           loading="eager"

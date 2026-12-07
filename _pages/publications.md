@@ -21,10 +21,12 @@ nav_order: 3
 
 <br>
 
-These publications are provided to the academic community for use in teaching and research. All copyrights remain with the appropriate parties as listed in the publications themselves.
+Full text is provided for teaching and research. All copyrights remain with the respective publishers, as listed in each publication.
 
 
 #### <b>Preprints</b>
+
+Micheli A, Perez T, Unsworth C, Khairnar A, Astley HC, Naughton N. **[Trunk stiffness of the American giant millipede during terrain bridging](https://www.biorxiv.org/content/10.64898/2026.11.11.765885v1){: target="_blank"}**. **bioRxiv:**2026.11.11.765885
 
 Phalak Y, Low WS, Khairnar A, Jantzen B, Naughton N, Li S. **[OpenPRC: A Unified Open-Source Framework for Physics-to-Task Evaluation in Physical Reservoir Computing](https://arxiv.org/pdf/2604.07423){: target="_blank"}**. **arXiv:**2604.07423
 
@@ -43,7 +45,7 @@ Khairnar A, Phalak Y, Wang J, Zhou Z, Jantzen B, Li S, Naughton N. **[Spider web
 
 Boron A, Zheng B, Zhou Z, Naughton N, Li S. **[Stochastic Entanglement of Deterministic Origami Tentacles For Robust Robotic Gripping](../pubs/2026_AdvSci.pdf){: target="_blank"}**. **Advanced Science**, 2026; e76810.
 
-Naughton N, Tekinapl A, Shivam K, Kim SH, Khairnar A, Kindratenko K, and Gazzola M. **[Neural reservoir control of a soft bio-hybrid arm](../pubs/2026_PNAS.pdf){: target="_blank"}**.  **PNAS**, 2026; 123:17.
+Naughton N, Tekinapl A, Shivam K, Kim SH, Khairnar A, Kindratenko K, and Gazzola M. **[Neural reservoir control of a bio-hybrid soft arm](../pubs/2026_PNAS.pdf){: target="_blank"}**.  **PNAS**, 2026; 123:17.
 
 <hr>
 

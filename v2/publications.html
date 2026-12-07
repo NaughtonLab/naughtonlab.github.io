@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications · Naughton Lab</title>
+  <meta name="description" content="Publications and preprints from the Naughton Lab at Virginia Tech, searchable and filterable by research theme.">
+  <meta name="theme-color" content="#0b1420">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..650;1,9..144,400..500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('nl-theme');if(t)d.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Naughton Lab home"><img src="img/logo.svg" alt="" width="30" height="30"><span><b>Naughton</b> Lab</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle><span></span><span></span><span class="sr-only">Menu</span></button>
+    <nav id="site-nav" class="site-nav" data-nav aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="people.html">People</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="news.html">News</a>
+      <a href="index.html#contact">Contact</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Publications</h1>
+    </div>
+  </section>
+
+  <section class="section-tight" style="padding-top:40px">
+    <div class="wrap">
+      <figure class="covers reveal" style="margin:0 0 40px">
+        <img src="img/media/covers.jpg" alt="Journal covers featuring the lab's work" width="2400" height="801">
+      </figure>
+
+      <div data-filter-root data-noun="papers">
+        <div class="toolbar">
+          <label class="search">
+            <span class="sr-only">Search publications</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Search title, author, journal…" data-filter-search autocomplete="off">
+          </label>
+          <div class="chips" role="group" aria-label="Filter by research theme">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="hydro" aria-pressed="false">Muscular hydrostats</button>
+            <button class="chip" type="button" data-filter="imaging" aria-pressed="false">dMRI &amp; tissue imaging</button>
+            <button class="chip" type="button" data-filter="control" aria-pressed="false">Soft robot control</button>
+            <button class="chip" type="button" data-filter="prc" aria-pressed="false">Reservoir computing</button>
+            <button class="chip" type="button" data-filter="measure" aria-pressed="false">Measurement</button>
+          </div>
+          <span class="result-count" data-filter-count aria-live="polite"></span>
+        </div>
+        <p class="fineprint">Full text is provided for teaching and research. All copyrights remain with the respective publishers, as listed in each publication.</p>
+
+        <div class="legend"><span><span class="me">Naughton N</span> = PI</span><span><span class="trainee">Underlined</span> = lab trainee</span></div>
+
+        <!-- Preprints -->
+        <div class="pub-year" data-filter-group>
+          <h2>Preprints</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="measure">
+              <p class="pub-title"><a href="https://www.biorxiv.org/content/10.64898/2026.11.11.765885v1" target="_blank" rel="noopener">Trunk stiffness of the American giant millipede during terrain bridging</a></p>
+              <p class="pub-authors"><span class="trainee">Micheli A</span>, <span class="trainee">Perez T</span>, Unsworth C, <span class="trainee">Khairnar A</span>, Astley HC, <span class="me">Naughton N</span></p>
+              <div class="pub-meta"><span class="venue">bioRxiv</span><span>2026.11.11.765885</span><span class="pub-links"><a href="../pubs/2026_bioRxiv.pdf" target="_blank" rel="noopener">PDF</a><a href="https://www.biorxiv.org/content/10.64898/2026.11.11.765885v1" target="_blank" rel="noopener">bioRxiv</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="prc">
+              <p class="pub-title"><a href="https://arxiv.org/pdf/2604.07423" target="_blank" rel="noopener">OpenPRC: A Unified Open-Source Framework for Physics-to-Task Evaluation in Physical Reservoir Computing</a></p>
+              <p class="pub-authors">Phalak Y, Low WS, <span class="trainee">Khairnar A</span>, Jantzen B, <span class="me">Naughton N</span>, Li S</p>
+              <div class="pub-meta"><span class="venue">arXiv</span><span>2604.07423</span><span class="pub-links"><a href="https://arxiv.org/pdf/2604.07423" target="_blank" rel="noopener">arXiv</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="https://www.biorxiv.org/content/10.64898/2026.03.12.711135v1" target="_blank" rel="noopener">The effect of microstructural variations in tendon and ligament on diffusion tensor MRI</a></p>
+              <p class="pub-authors">Focht M, <span class="trainee">Borole A</span>, Moghaddam A, Wagoner Johnson A, Pineda Guzman R, Damon B, <span class="me">Naughton N</span>, Kersh M</p>
+              <div class="pub-meta"><span class="venue">bioRxiv</span><span>2026.03.12.711135</span><span class="pub-links"><a href="https://www.biorxiv.org/content/10.64898/2026.03.12.711135v1" target="_blank" rel="noopener">bioRxiv</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="other">
+              <p class="pub-title"><a href="https://www.biorxiv.org/content/10.64898/2025.12.12.693958v1" target="_blank" rel="noopener">Universal genomic constraints in the evolvability of thermal physiology</a></p>
+              <p class="pub-authors">Waldron B, Tarimo E, Sashittal P, <span class="me">Naughton N</span>, Muñoz M, Uyeda J</p>
+              <div class="pub-meta"><span class="venue">bioRxiv</span><span>2025.12.12.693958</span><span class="pub-links"><a href="https://www.biorxiv.org/content/10.64898/2025.12.12.693958v1" target="_blank" rel="noopener">bioRxiv</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2026 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2026</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="hydro">
+              <p class="pub-title"><a href="../pubs/2026_CurrBio.pdf" target="_blank" rel="noopener">Muscular Hydrostats</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span></p>
+              <div class="pub-meta"><span class="venue">Current Biology</span><span>36(19):R1012–R1016</span><span class="pub-links"><a href="../pubs/2026_CurrBio.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="prc">
+              <p class="pub-title"><a href="../pubs/2026_JIMSS.pdf" target="_blank" rel="noopener">Spider web inspired sensing using fiber network physical reservoirs</a></p>
+              <p class="pub-authors"><span class="trainee">Khairnar A</span>, Phalak Y, Wang J, Zhou Z, Jantzen B, Li S, <span class="me">Naughton N</span></p>
+              <div class="pub-meta"><span class="venue">Journal of Intelligent Material Systems and Structures</span><span class="pub-links"><a href="../pubs/2026_JIMSS.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="hydro">
+              <p class="pub-title"><a href="../pubs/2026_AdvSci.pdf" target="_blank" rel="noopener">Stochastic Entanglement of Deterministic Origami Tentacles For Robust Robotic Grasping</a></p>
+              <p class="pub-authors">Boron A, <span class="trainee">Zheng B</span>, Zhou Z, <span class="me">Naughton N</span>, Li S</p>
+              <div class="pub-meta"><span class="venue">Advanced Science</span><span>e76810</span><span class="pub-links"><a href="../pubs/2026_AdvSci.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="control prc">
+              <p class="pub-title"><a href="../pubs/2026_PNAS.pdf" target="_blank" rel="noopener">Neural reservoir control of a bio-hybrid soft arm</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Tekinalp A, Shivam K, Kim SH, <span class="trainee">Khairnar A</span>, Kindratenko V, Gazzola M</p>
+              <div class="pub-meta"><span class="venue">PNAS</span><span>123:17</span><span class="pub-links"><a href="../pubs/2026_PNAS.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2025 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2025</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="prc">
+              <p class="pub-title"><a href="../pubs/2025_SMASIS.pdf" target="_blank" rel="noopener">Physical Reservoir Computing With Compliant Fiber Networks</a></p>
+              <p class="pub-authors"><span class="trainee">Khairnar A</span>, Phalak Y, Wang J, Zhou Z, Rümmelein J, Jantzen B, Li S, <span class="me">Naughton N</span></p>
+              <div class="pub-meta"><span class="venue">ASME Conference on Smart Materials, Adaptive Structures and Intelligent Systems (SMASIS)</span><span>p167868</span><span class="pub-links"><a href="../pubs/2025_SMASIS.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2024 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2024</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="hydro measure control">
+              <p class="pub-title"><a href="../pubs/2024_PNAS.pdf" target="_blank" rel="noopener">Topology, dynamics, and control of a muscle-architected soft arm</a></p>
+              <p class="pub-authors">Tekinalp A, <span class="me">Naughton N</span>, Kim SH, Halder U, Gillette R, Mehta PG, Kier W, Gazzola M</p>
+              <div class="pub-meta"><span class="venue">PNAS</span><span>121:41</span><span class="pub-links"><a href="../pubs/2024_PNAS.pdf" target="_blank" rel="noopener">PDF</a><a class="cover" href="../pubs/2024_PNAS_cover.pdf" target="_blank" rel="noopener">★ Cover</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2024_TMI.pdf" target="_blank" rel="noopener">Accelerated, physics-inspired inference of skeletal muscle microstructure from diffusion-weighted MRI</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Cahoon S, Sutton B, Georgiadis JG</p>
+              <div class="pub-meta"><span class="venue">IEEE Transactions on Medical Imaging</span><span>43:11</span><span class="pub-links"><a href="../pubs/2024_TMI.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="measure">
+              <p class="pub-title"><a href="../pubs/2024_SciAdv.pdf" target="_blank" rel="noopener">Highly stretchable and customizable microneedle electrode arrays for intramuscular electromyography</a></p>
+              <p class="pub-authors">Zhao Q, Gribkova E, Shen Y, Cui J, <span class="me">Naughton N</span>, Liu L, Seo J, Tong B, Gazzola M, Gillette R, Zhao H</p>
+              <div class="pub-meta"><span class="venue">Science Advances</span><span>10:18</span><span class="pub-links"><a href="../pubs/2024_SciAdv.pdf" target="_blank" rel="noopener">PDF</a><a class="cover" href="../pubs/2024_SciAdv_cover.jpg" target="_blank" rel="noopener">★ Cover</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2023 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2023</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2023_ABE.pdf" target="_blank" rel="noopener">Assessment of Mechanically Induced Changes in Helical Fiber Microstructure Using Diffusion Tensor Imaging</a></p>
+              <p class="pub-authors">Pineda Guzman RA, <span class="me">Naughton N</span>, Majumdar S, Damon B, Kersh ME</p>
+              <div class="pub-meta"><span class="venue">Annals of Biomedical Engineering</span><span>27:1-3</span><span class="pub-links"><a href="../pubs/2023_ABE.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="control">
+              <p class="pub-title"><a href="../pubs/2023_AIS.pdf" target="_blank" rel="noopener">Hierarchical control and learning of a foraging CyberOctopus</a></p>
+              <p class="pub-authors">Shih CH, <span class="me">Naughton N</span>, Halder U, Chang HS, Kim SH, Gillette R, Mehta PG, Gazzola M</p>
+              <div class="pub-meta"><span class="venue">Advanced Intelligent Systems</span><span>11:2300088</span><span class="pub-links"><a href="../pubs/2023_AIS.pdf" target="_blank" rel="noopener">PDF</a><a class="cover" href="../pubs/2023_AIS_cover.pdf" target="_blank" rel="noopener">★ Cover</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="control">
+              <p class="pub-title"><a href="../pubs/2023_PRSA.pdf" target="_blank" rel="noopener">Energy Shaping Control of a Muscular Octopus Arm Moving in Three Dimensions</a></p>
+              <p class="pub-authors">Chang HS, Halder U, Shih CH, <span class="me">Naughton N</span>, Gazzola M, Mehta PG</p>
+              <div class="pub-meta"><span class="venue">Proceedings of the Royal Society A</span><span>479:20220593</span><span class="pub-links"><a href="../pubs/2023_PRSA.pdf" target="_blank" rel="noopener">PDF</a><a class="cover" href="../pubs/2023_PRSA_cover.pdf" target="_blank" rel="noopener">★ Cover</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2021 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2021</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="hydro control">
+              <p class="pub-title"><a href="../pubs/2021_RAL.pdf" target="_blank" rel="noopener">Elastica: A compliant mechanics environment for soft robotic control</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Sun J, Tekinalp A, Parthasarathy T, Chowdhary G, Gazzola M</p>
+              <div class="pub-meta"><span class="venue">IEEE Robotics and Automation Letters</span><span>6(2):3389–3396</span><span class="pub-links"><a href="../pubs/2021_RAL.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="hydro">
+              <p class="pub-title"><a href="../pubs/2021_NatComm.pdf" target="_blank" rel="noopener">Friction modulation in limbless, three-dimensional gaits and heterogeneous terrains</a></p>
+              <p class="pub-authors">Zhang XZ, <span class="me">Naughton N</span>, Parthasarathy T, Gazzola M</p>
+              <div class="pub-meta"><span class="venue">Nature Communications</span><span>12:6076</span><span class="pub-links"><a href="../pubs/2021_NatComm.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="control">
+              <p class="pub-title"><a href="../pubs/2021_CDC.pdf" target="_blank" rel="noopener">Controlling a CyberOctopus Soft Arm with Muscle-like Actuation</a></p>
+              <p class="pub-authors">Chang HS, Halder U, Gribkova E, Tekinalp A, <span class="me">Naughton N</span>, Gazzola M, Mehta PG</p>
+              <div class="pub-meta"><span class="venue">IEEE Conference on Decision and Control (CDC)</span><span>p.1383–1390</span><span class="pub-links"><a href="../pubs/2021_CDC.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2021_PMB.pdf" target="_blank" rel="noopener">Sensitivity analysis of effective transverse viscoelastic and diffusional properties of tissue with myelinated axons</a></p>
+              <p class="pub-authors">Sullivan DJ, Wu X, Gallo NR, <span class="me">Naughton N</span>, Georgiadis JG, Pelegri AA</p>
+              <div class="pub-meta"><span class="venue">Physics in Medicine and Biology</span><span>66(3):035027</span><span class="pub-links"><a href="../pubs/2021_PMB.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2020 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2020</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2020_PRE.pdf" target="_blank" rel="noopener">Lattice Boltzmann method for simulation of diffusion magnetic resonance imaging physics in multiphase tissue models</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Tennyson CG, Georgiadis JG</p>
+              <div class="pub-meta"><span class="venue">Physical Review E</span><span>102(4):043305</span><span class="pub-links"><a href="../pubs/2020_PRE.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2020_MRM.pdf" target="_blank" rel="noopener">Global sensitivity analysis of skeletal muscle dMRI metrics: Effects of microstructural and pulse parameters</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Georgiadis JG</p>
+              <div class="pub-meta"><span class="venue">Magnetic Resonance in Medicine</span><span>83:1458–1470</span><span class="pub-links"><a href="../pubs/2020_MRM.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2019 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2019</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2019_PMB.pdf" target="_blank" rel="noopener">Comparison of two-compartment exchange and continuum models of dMRI in skeletal muscle</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Georgiadis JG</p>
+              <div class="pub-meta"><span class="venue">Physics in Medicine and Biology</span><span>64(15):155004</span><span class="pub-links"><a href="../pubs/2019_PMB.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+            <li class="pub" data-filter-item data-tags="imaging">
+              <p class="pub-title"><a href="../pubs/2019_PEARC.pdf" target="_blank" rel="noopener">Connecting Diffusion MRI to Skeletal Muscle Microstructure: Leveraging Meta-Models and GPU-acceleration</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Georgiadis JG</p>
+              <div class="pub-meta"><span class="venue">Practice and Experience in Advanced Research Computing (PEARC '19)</span><span>p7, Chicago, IL</span><span class="pub-links"><a href="../pubs/2019_PEARC.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- 2014 -->
+        <div class="pub-year" data-filter-group>
+          <h2>2014</h2>
+          <ol class="pubs">
+            <li class="pub" data-filter-item data-tags="other">
+              <p class="pub-title"><a href="../pubs/2014_JBiSE.pdf" target="_blank" rel="noopener">Impacts of waveforms on the fluid flow, wall shear stress, and flow distribution in cerebral aneurysms and the development of a universal reduced pressure</a></p>
+              <p class="pub-authors"><span class="me">Naughton N</span>, Plourde BD, Stark JR, Hodis S, Abraham JP</p>
+              <div class="pub-meta"><span class="venue">Journal of Biomedical Science and Engineering</span><span>7(01):7</span><span class="pub-links"><a href="../pubs/2014_JBiSE.pdf" target="_blank" rel="noopener">PDF</a></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <p class="empty" data-filter-empty hidden>No publications match that search. Try a different term or theme.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30"><span><b>Naughton</b> Lab</span></a>
+      <p>Biomechanical Systems Lab<br>Department of Mechanical Engineering<br>Virginia Tech</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul><li><a href="research.html">Research</a></li><li><a href="people.html">People</a></li><li><a href="publications.html">Publications</a></li><li><a href="news.html">News</a></li></ul>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <address>213-B Goodwin Hall<br>635 Prices Fork Rd.<br>Blacksburg, VA 24061</address>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="mailto:nnaughton@vt.edu">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=qc6CJjYAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0002-5553-4718" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="https://github.com/NaughtonLab" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> Naughton Lab · Virginia Tech</span>
+  </div>
+</footer>
+</body>
+</html>

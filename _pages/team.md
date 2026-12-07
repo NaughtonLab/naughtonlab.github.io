@@ -62,10 +62,35 @@ nav_order: 2
             </div> -->
           </div>
           <div class="clearfix">
-          <h2 id="primary-investigator">Principle Investigator</h2>
+          <h2 id="primary-investigator">Principal Investigator</h2>
           <h5 id="primary-investigator">Noel Naughton</h5>
-            <p>I am currently an Assistant Professor of Mechancial Engineering at Virginia Tech. Before this I was a Beckman Institute Postdoctoral Fellow at the University of Illinois at Urbana-Champaign’s Beckman Institute of Advanced Science and Technology. I earned my Ph.D. in Mechanical Engineering at the University of Illinois at Urbana-Champaign, where I was an NSF Graduate Fellow. I am originally from St. Paul, MN where I completed my undergrad at the University of Saint Thomas.</p>
+            <p>I am an Assistant Professor of Mechanical Engineering at Virginia Tech. Before this I was a Beckman Institute Postdoctoral Fellow at the University of Illinois Urbana-Champaign's Beckman Institute for Advanced Science and Technology. I earned my Ph.D. in Mechanical Engineering at the University of Illinois Urbana-Champaign, where I was an NSF Graduate Research Fellow. I am originally from St. Paul, MN, where I completed my undergraduate degree at the University of St. Thomas.</p>
           </div>
+
+<h2 id="postdocs">Postdoctoral Researchers</h2>
+
+<hr>
+
+<div class="clearfix">
+
+<div class="profile float-left" >
+  <figure>
+    <picture>
+      <img src="/assets/img/bennington_headshot_cropped.jpg" class="img-fluid z-depth-1 thumbnail center-img" width="100%" height="auto" alt="Michael Bennington" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+    </picture>
+  </figure>
+  <div class="more-info">
+  <p><b>Michael Bennington</b> </p> <br>
+      <p>Postdoctoral Researcher</p> <br>
+      <p>mbenning@vt.edu </p>
+  </div>
+</div>
+
+<p>I am a postdoctoral researcher in Mechanical Engineering at Virginia Tech in the Biomechanical Systems Lab. Before joining VT, I completed my PhD in Mechanical Engineering at Carnegie Mellon University in the Biohybrid and Organic Robotics Group (BORG). At CMU, I studied the neuromechanics of feeding behaviors in the sea slug <em>Aplysia</em> as a NSF Graduate Research Fellow and CMU Presidential Research Fellow. I completed my undergraduate degree in Bioengineering at the University of California, San Diego, where I conducted research in cardiovascular mechanics.</p>
+
+</div>
+
+ <br>
 
 <h2 id="primary-investigator">Graduate Students</h2>
 
@@ -145,37 +170,11 @@ nav_order: 2
 <div class="profile float-left" >
   <figure>
     <picture>
-      <img src="/assets/img/fleck_headshot_cropped.jpg" class="img-fluid z-depth-1 thumbnail center-img" width="100%" height="auto" alt="no_headshot.jpg" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-    </picture>
-  </figure>
-  <div class="more-info">
-  <p><b>Gavin Fleck</b> </p> <br>
-      <p>M.S. Student</p> <br>
-      <p>Mechanical Engineering</p> <br>
-  </div>
-</div>
-
-<div class="profile float-left" >
-  <figure>
-    <picture>
       <img src="/assets/img/deridder_headshot.png" class="img-fluid z-depth-1 thumbnail center-img" width="100%" height="auto" alt="no_headshot.jpg" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
     </picture>
   </figure>
   <div class="more-info">
   <p><b>Colin DeRidder</b> </p> <br>
-      <p>M.S. Student</p> <br>
-      <p>Mechanical Engineering</p> <br>
-  </div>
-</div>
-
-<div class="profile float-left" >
-  <figure>
-    <picture>
-      <img src="/assets/img/no_headshot.jpg" class="img-fluid z-depth-1 thumbnail center-img" width="100%" height="auto" alt="no_headshot.jpg" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-    </picture>
-  </figure>
-  <div class="more-info">
-  <p><b>Shane Scott</b> </p> <br>
       <p>M.S. Student</p> <br>
       <p>Mechanical Engineering</p> <br>
   </div>
@@ -268,27 +267,6 @@ nav_order: 2
   </div>
 </div>
 
-<div class="profile float-left" >
-  <figure>
-    <picture>
-      <img src="/assets/img/hindley_headshot_cropped.jpg" class="img-fluid z-depth-1 thumbnail center-img" width="100%" height="auto" alt="hindley_headshot_cropped.jpg" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
-    </picture>
-  </figure>
-  <div class="more-info">
-  <p><b>Hindley Xue</b> </p> <br>
-      <p>Junior</p> <br>
-      <p>Mechanical Engineering</p> <br>
-  </div>
-</div>
-
-
-
-
-
-
-
-
-
 <!--
 <div class="profile float-left" >
   <figure>
@@ -324,11 +302,13 @@ nav_order: 2
 <h2 id="alumni">Alumni</h2>
 <hr>
   <ul>
-  <li>Robert Lorence (M.S.) - Researcher @ Monash University</li>
+  <li>Gavin Fleck (M.S.) - Northrop Grumman</li>
+  <li>Shane Scott (M.S.) - Super Radiator Coils</li>
+  <li>Robert Lorence (M.S.) - Ph.D. student, University of Auckland, New Zealand</li>
   <li>Azhar Ramadhan (UG) - Boeing</li>
-  <li>Michael Chiou (UG) - PhD student @ UPenn</li>
+  <li>Michael Chiou (UG) - Ph.D. student, University of Pennsylvania</li>
   <li>Kenneth George (UG)</li>
-  <li>Tim Perez (UG)</li>
+  <li>Tim Perez (UG) - Framatome</li>
 </ul>
 
   

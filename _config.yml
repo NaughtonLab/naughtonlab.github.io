@@ -277,6 +277,15 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # /v2/ and /v3/ are alternate designs of the same site: keep them out of the sitemap
+  - scope:
+      path: "v2"
+    values:
+      sitemap: false
+  - scope:
+      path: "v3"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
@@ -286,7 +295,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js", "assets/libs/**/*"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "assets/libs/**/*", "v2/**/*", "v3/**/*"]
   uglifier_args:
     harmony: true
 
