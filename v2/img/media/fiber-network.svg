@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Schematic of a spider-web-like fiber network reservoir with an input vibration and sensor nodes">
+<rect width="480" height="320" fill="#0d1622"/>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1b2a3d"/><stop offset="1" stop-color="#0d1622"/></radialGradient></defs>
+<circle cx="240" cy="160" r="160" fill="url(#g)"/>
+<polygon points="368.8,154.6 370.1,205.3 333.0,271.1 295.3,285.0 225.0,291.9 171.4,288.3 147.2,243.8 100.2,189.5 110.3,147.2 135.9,86.9 165.7,57.5 213.6,31.9 281.4,24.2 332.8,71.9 359.4,93.3" fill="none" stroke="#9fb3c8" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="240" y1="160" x2="368.8" y2="154.6" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="370.1" y2="205.3" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="333.0" y2="271.1" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="295.3" y2="285.0" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="225.0" y2="291.9" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="171.4" y2="288.3" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="147.2" y2="243.8" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="100.2" y2="189.5" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="110.3" y2="147.2" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="135.9" y2="86.9" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="165.7" y2="57.5" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="213.6" y2="31.9" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="281.4" y2="24.2" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="332.8" y2="71.9" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<line x1="240" y1="160" x2="359.4" y2="93.3" stroke="#c9d6e3" stroke-opacity=".7" stroke-width="1.1"/>
+<polygon points="250.9,159.5 251.1,163.9 247.3,168.7 244.2,169.5 238.8,170.5 234.2,170.9 232.1,167.2 229.0,162.3 230.1,159.0 231.7,154.2 233.8,151.4 237.7,149.1 243.3,149.2 247.1,153.3 249.4,154.8" fill="none" stroke="#c9d6e3" stroke-opacity="0.28" stroke-width=".9"/>
+<polygon points="262.1,159.1 261.2,167.4 254.1,176.9 248.5,179.3 237.5,182.2 228.3,181.9 224.8,173.7 218.8,164.5 220.0,158.0 222.5,147.7 227.3,142.4 235.7,139.1 246.3,139.4 254.8,146.0 259.9,148.9" fill="none" stroke="#c9d6e3" stroke-opacity="0.31" stroke-width=".9"/>
+<polygon points="271.7,158.7 270.1,170.5 261.7,185.9 253.6,190.6 236.1,193.9 223.1,191.6 218.5,179.4 207.5,166.8 208.2,156.9 213.2,141.2 221.5,134.5 233.9,130.3 249.6,128.6 263.4,137.8 270.7,142.8" fill="none" stroke="#c9d6e3" stroke-opacity="0.34" stroke-width=".9"/>
+<polygon points="279.9,158.3 279.6,173.8 270.7,196.7 258.9,202.7 235.0,203.6 218.8,199.7 211.8,185.5 194.1,169.7 195.7,155.6 205.5,135.7 216.8,127.9 232.0,121.1 253.5,115.6 271.8,129.8 280.1,137.6" fill="none" stroke="#c9d6e3" stroke-opacity="0.37" stroke-width=".9"/>
+<polygon points="288.9,157.9 291.7,178.0 279.8,207.6 263.5,213.1 234.2,211.4 213.9,208.7 203.3,193.2 180.2,172.6 184.9,154.6 199.3,131.4 211.8,121.1 229.6,109.2 257.7,102.0 278.5,123.5 287.3,133.6" fill="none" stroke="#c9d6e3" stroke-opacity="0.40" stroke-width=".9"/>
+<polygon points="300.9,157.4 305.7,182.9 287.1,216.3 266.8,220.5 233.2,220.0 207.5,220.8 193.3,202.2 168.9,175.0 177.1,153.8 192.7,126.7 205.2,112.0 226.7,95.5 261.1,90.8 283.5,118.7 294.4,129.6" fill="none" stroke="#c9d6e3" stroke-opacity="0.42" stroke-width=".9"/>
+<polygon points="315.4,156.8 318.1,187.2 292.0,222.1 269.6,227.0 231.8,232.4 199.8,235.2 184.3,210.3 161.3,176.6 170.4,153.1 183.1,120.1 197.0,100.6 224.2,83.1 263.4,83.3 289.3,113.2 304.6,124.0" fill="none" stroke="#c9d6e3" stroke-opacity="0.45" stroke-width=".9"/>
+<polygon points="328.4,156.3 326.3,190.0 296.7,227.7 273.8,236.4 230.0,247.7 192.9,248.1 178.3,215.7 154.6,178.0 160.8,152.2 171.0,111.6 189.1,89.7 222.5,74.9 265.4,76.9 298.0,104.9 318.1,116.4" fill="none" stroke="#c9d6e3" stroke-opacity="0.48" stroke-width=".9"/>
+<polygon points="336.7,155.9 331.5,191.8 304.2,236.8 280.0,250.3 228.4,261.9 188.5,256.2 174.5,219.1 143.7,180.3 146.4,150.8 159.7,103.6 183.7,82.3 221.4,69.8 268.5,66.7 309.3,94.2 331.9,108.7" fill="none" stroke="#c9d6e3" stroke-opacity="0.51" stroke-width=".9"/>
+<polygon points="341.3,155.7 338.7,194.4 315.4,250.1 286.9,265.9 227.4,270.6 186.1,260.7 169.6,223.5 127.3,183.7 130.2,149.2 152.4,98.5 181.0,78.5 220.0,62.9 273.3,51.0 319.6,84.4 341.4,103.4" fill="none" stroke="#c9d6e3" stroke-opacity="0.54" stroke-width=".9"/>
+<polygon points="347.5,155.5 351.9,199.0 327.1,264.1 292.1,277.7 226.9,274.8 182.7,267.0 160.5,231.8 109.4,187.5 117.8,147.9 149.0,96.1 177.9,74.2 217.4,50.1 278.6,33.5 325.8,78.5 345.9,100.9" fill="none" stroke="#c9d6e3" stroke-opacity="0.57" stroke-width=".9"/>
+<circle cx="309.7" cy="243.3" r="10" fill="none" stroke="#ff5a5f" stroke-opacity="0.80" stroke-width="1.6"/>
+<circle cx="309.7" cy="243.3" r="20" fill="none" stroke="#ff5a5f" stroke-opacity="0.55" stroke-width="1.6"/>
+<circle cx="309.7" cy="243.3" r="32" fill="none" stroke="#ff5a5f" stroke-opacity="0.30" stroke-width="1.6"/>
+<circle cx="309.7" cy="243.3" r="5" fill="#ff5a5f"/>
+<circle cx="189.0" cy="206.1" r="7" fill="none" stroke="#4fd1c5" stroke-opacity=".5"/><circle cx="189.0" cy="206.1" r="3.6" fill="#4fd1c5"/>
+<circle cx="153.6" cy="99.3" r="7" fill="none" stroke="#4fd1c5" stroke-opacity=".5"/><circle cx="153.6" cy="99.3" r="3.6" fill="#4fd1c5"/>
+<circle cx="257.4" cy="103.0" r="7" fill="none" stroke="#4fd1c5" stroke-opacity=".5"/><circle cx="257.4" cy="103.0" r="3.6" fill="#4fd1c5"/>
+<circle cx="358.5" cy="155.0" r="7" fill="none" stroke="#4fd1c5" stroke-opacity=".5"/><circle cx="358.5" cy="155.0" r="3.6" fill="#4fd1c5"/>
+<circle cx="235.0" cy="203.5" r="7" fill="none" stroke="#4fd1c5" stroke-opacity=".5"/><circle cx="235.0" cy="203.5" r="3.6" fill="#4fd1c5"/>
+<g font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#9fb3c8"><circle cx="20" cy="304" r="4" fill="#ff5a5f"/><text x="30" y="308">input</text><circle cx="86" cy="304" r="4" fill="#4fd1c5"/><text x="96" y="308">sensor readout</text></g>
+</svg>
